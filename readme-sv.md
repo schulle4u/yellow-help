@@ -1,16 +1,16 @@
 # Help 1.0.2
 
-Dokumentation av grunderna. Tillägg för Yellow. Utvecklad av Anna Svensson.
+Dokumentation av grunderna. Tillägg för Yellow. Utvecklad av Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
 ## Hur man installerar ett tillägg
 
-[Ladda ner ZIP-filen](https://github.com/annaesvensson/yellow-help/archive/refs/heads/main.zip) och kopiera den till din `system/extensions` mapp. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
+[Ladda ner ZIP-filen](https://github.com/schulle4u/yellow-help/archive/refs/heads/main.zip) och kopiera den till din `system/extensions` mapp. [Läs mer om tillägg](https://github.com/annaesvensson/yellow-update/tree/main/readme-sv.md).
 
 ## Hur man använder hjälpen
 
-Hjälpen finns på din webbplats som `http://website/help/`. Tidigare fanns den även tillgänglig på den officiella webbplatsen, som stängdes ner i slutet av 2026. Hjälpen visar dig hur man gör små webbsidor, wikier och bloggar. Här hittar du instruktioner om hur du kan anpassa din webbplats med hjälp av tillägg, systeminställningar, HTML och CSS. För utvecklare och designers finns information om vad som kan göras med API:et. 
+Hjälpen finns på din webbplats som `http://website/help/`. Tidigare fanns den även tillgänglig på den Datenstrom webbplatsen, som stängdes ner i slutet av 2026. Hjälpen visar dig hur man gör små webbsidor, wikier och bloggar. Här hittar du instruktioner om hur du kan anpassa din webbplats med hjälp av tillägg, systeminställningar, HTML och CSS. För utvecklare och designers finns information om vad som kan göras med API:et. 
 
 Observera att denna version av hjälpen inte längre underhålls och informationen kan vara föråldrad. ⚠️
 
@@ -25,3 +25,5 @@ Du hittar grundläggande dokumentation för webbsidor i [installationsprogrammet
 ## Tack
 
 Detta tillägg innehåller ett foto av Bruno Cervera. Tack för det vackra fotot.
+
+Anna Svensson skötte tidigare underhållet av detta tillägg. Tack för ditt hårda arbete.

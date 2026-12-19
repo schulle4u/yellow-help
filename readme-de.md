@@ -1,16 +1,16 @@
 # Help 1.0.2
 
-Dokumentation der Grundlagen. Erweiterung für Yellow. Entwickelt von Anna Svensson.
+Dokumentation der Grundlagen. Erweiterung für Yellow. Entwickelt von Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Bildschirmfoto" /></p>
 
 ## Wie man eine Erweiterung installiert
 
-[ZIP-Datei herunterladen](https://github.com/annaesvensson/yellow-help/archive/refs/heads/main.zip) und in dein `system/extensions`-Verzeichnis kopieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
+[ZIP-Datei herunterladen](https://github.com/schulle4u/yellow-help/archive/refs/heads/main.zip) und in dein `system/extensions`-Verzeichnis kopieren. [Weitere Informationen zu Erweiterungen](https://github.com/annaesvensson/yellow-update/tree/main/readme-de.md).
 
 ## Wie man die Hilfe benutzt
 
-Die Hilfe ist auf deiner Webseite vorhanden als `http://website/help/`. Zuvor war sie auch auf der offiziellen Website vorhanden, die Ende 2026 geschlossen wurde. Die Hilfe zeigt dir wie man kleine Webseiten, Wikis und Blogs macht. Hier findest du Anleitungen wie du deine Webseite mithilfe von Erweiterungen, Systemeinstellungen, HTML und CSS anpassen kannst. Für Entwickler und Designer gibt es Informationen was man mit der API machen kann. 
+Die Hilfe ist auf deiner Webseite vorhanden als `http://website/help/`. Zuvor war sie auch auf der Datenstrom-Website vorhanden, die Ende 2026 geschlossen wurde. Die Hilfe zeigt dir wie man kleine Webseiten, Wikis und Blogs macht. Hier findest du Anleitungen wie du deine Webseite mithilfe von Erweiterungen, Systemeinstellungen, HTML und CSS anpassen kannst. Für Entwickler und Designer gibt es Informationen was man mit der API machen kann. 
 
 Bitte beachte, diese Version der Hilfe wird nicht mehr gepflegt und die Informationen sind möglicherweise veraltet. ⚠️
 
@@ -25,3 +25,5 @@ Du findest grundlegende Dokumentation für Webseiten im [Installationsprogramm](
 ## Danksagung
 
 Diese Erweiterung enthält ein Foto von Bruno Cervera. Danke für das schöne Foto.
+
+Anna Svensson hat sich zuvor um die Erweiterung gekümmert. Vielen Dank für die harte Arbeit.

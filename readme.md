@@ -1,16 +1,16 @@
 # Help 1.0.2
 
-Documentation of the basics. Extension for Yellow. Developed by Anna Svensson.
+Documentation of the basics. Extension for Yellow. Developed by Steffen Schultz.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
 ## How to install an extension
 
-[Download ZIP file](https://github.com/annaesvensson/yellow-help/archive/refs/heads/main.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
+[Download ZIP file](https://github.com/schulle4u/yellow-help/archive/refs/heads/main.zip) and copy it into your `system/extensions` folder. [Learn more about extensions](https://github.com/annaesvensson/yellow-update).
 
 ## How to use the help
 
-The help is available on your website as `http://website/help/`. Previously it was also available on the official website, which was shut down at the end of 2026. The help shows you how to make small websites, wikis and blogs. Here you will find instructions on how to customise your website using extensions, system settings, HTML and CSS. For developers and designers there is information on what can be done with the API. 
+The help is available on your website as `http://website/help/`. Previously it was also available on the Datenstrom website, which was shut down at the end of 2026. The help shows you how to make small websites, wikis and blogs. Here you will find instructions on how to customise your website using extensions, system settings, HTML and CSS. For developers and designers there is information on what can be done with the API. 
 
 Please note this version of the help is no longer maintained and the information may be outdated. ⚠️
 
@@ -25,3 +25,5 @@ You can find basic documentation for websites in the [installer](https://github.
 ## Acknowledgements
 
 This extension includes a photo by Bruno Cervera. Thank you for the beautiful photo.
+
+Anna Svensson previously maintained this extension. Thank you for your hard work.
