@@ -1,5 +1,5 @@
 <?php
-// Help extension, https://github.com/annaesvensson/yellow-help
+// Help extension, https://github.com/schulle4u/yellow-help
 
 class YellowHelp {
     const VERSION = "1.0.2";
